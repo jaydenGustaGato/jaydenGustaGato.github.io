@@ -50,6 +50,7 @@ h5 {
     font-family: "Baumans", sans-serif;
     font-style: normal;
     text-decoration: none;
+    margin: 0.5rem 0 0.5rem 0;
     color: black;
 }
 p {
@@ -94,12 +95,10 @@ a {
     color: rgb(0, 0, 0);
 }
 .notHome_banner_header {
-    font-size: 4rem;
     color: rgb(0, 0, 0);
     margin-bottom: 0.5rem;
 }
-.notHome_banner_text {   
-    margin-top: 0.5rem;
+.notHome_banner_h5 {   
     color: rgb(0, 0, 0);
 }
 .notHome_banner_img {
@@ -809,7 +808,6 @@ a {
 
 /* Navigation page specific styling */
 .miniheader {
-    font-size: 1.25rem;
     text-decoration: none;
     margin-bottom: 1rem;
     color: rgb(117, 117, 117);
