@@ -302,7 +302,7 @@ a {
     width: 100vw;
     height: 100vh;
 
-    background-image: url("black_train.jpg");
+    background-image: url("trainsunsetgif.gif");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -516,6 +516,7 @@ a {
     box-sizing: border-box;
 
     padding: 2% 8% 0 8%;
+    margin-bottom: 50px;
 }
 #about_content_section > div{
     display: flex;
@@ -720,6 +721,7 @@ a {
     height: 100vh;
     box-sizing: border-box;
     padding: 2% 8% 5% 8%;
+    margin-bottom: 10%;
 }
 #rent_vehicle > h2, #public_transit > h2, #private_transit > h2, #special_transit > h2 {
     margin: 0 0 2rem 0;
