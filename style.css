@@ -18,7 +18,7 @@ h1 {
     margin: 0;
     font-family: "Baumans", sans-serif;
     font-style: normal;
-    color: black;
+    color: #1E1009;
 }
 h2 {
     font-size: 2.5rem;
@@ -26,7 +26,7 @@ h2 {
     font-family: "Baumans", sans-serif;
     font-style: normal;
     text-decoration: none;
-    color: black;
+    color: #1E1009;
 }
 h3 {
     font-size: 2rem;
@@ -34,7 +34,7 @@ h3 {
     font-family: "Baumans", sans-serif;
     font-style: normal;
     text-decoration: none;
-    color: black;
+    color: #1E1009;
     line-height: 2.3rem;
 }
 h4 {
@@ -43,7 +43,7 @@ h4 {
     font-family: "Baumans", sans-serif;
     font-style: normal;
     text-decoration: none;
-    color: black;
+    color: #1E1009;
     margin: 0.5rem 0 0.5rem 0;
 }
 h5 {
@@ -53,18 +53,32 @@ h5 {
     font-style: normal;
     text-decoration: none;
     margin: 0.5rem 0 0.5rem 0;
-    color: black;
+    color: #1E1009;
 }
 p {
     font-family: "Offside", sans-serif;
     font-size: 1rem;
     font-weight: normal;
     text-decoration: none;
-    color: black;
 }
 a {
     text-decoration: none;
-    color: black;
+    color: #1E1009;
+}
+.yellow_text {
+    color: #EDB45A;
+}
+.blue_text {
+    color: #007CBE;
+}
+.taupe_text {
+    color: #93806E;
+}
+.umber_text {
+    color: #5D4224;
+}
+.coffee_text {
+    color: #1E1009;
 }
 
 /* for anything in the menu bar/hero banner */
@@ -72,7 +86,6 @@ a {
     font-size: 1.25rem;
     text-decoration: none;
     margin-right: 1rem;
-    color: rgb(0, 0, 0);
 }
 /* General top layout of most of my pages other than home */
 .noHomeOnlyBanner {
@@ -83,8 +96,9 @@ a {
     height: 75vh;
 
     padding: 0 8% 0 8%;
+    background-color: #1E1009;
 }
-.notHome_banner_text{
+.notHome_banner_text {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -93,15 +107,13 @@ a {
     width: 45%;
     height: fit-content;
     text-align: left;
-
-    color: rgb(0, 0, 0);
 }
 .notHome_banner_header {
-    color: rgb(0, 0, 0);
+    color: #EDB45A;
     margin-bottom: 0.5rem;
 }
 .notHome_banner_h5 {   
-    color: rgb(0, 0, 0);
+    color: #93806E;;
 }
 .notHome_banner_img {
     width: 400px;
@@ -120,7 +132,12 @@ a {
     background-size: cover;
     background-position: center;
 }
-
+body:not(#home) .menu_text, body:not(#home) .logo_text {
+    color: #EDB45A;
+}
+body:not(#home) .menu_button_line {
+    background-color: #EDB45A;
+}
 
 /* Animations */
 @keyframes addBackground {
@@ -230,9 +247,11 @@ a {
 
     background-color: rgba(255, 255, 255, 0);
 }
+/*
 #home .nav_bar {
     background: linear-gradient(180deg, rgba(255, 255, 255, 0.919) 0% 60%, rgba(255, 255, 255, 0.664) 85%, rgba(255, 255, 255, 0));
 }
+*/
 .nav_logo {
     display: flex;
     flex-direction: row;
@@ -279,8 +298,8 @@ a {
     margin-left: 2rem;
     font-size: 4rem;
     text-align: left;
+    text-shadow: rgba(243, 195, 1, 0.9) 0px 0px 55px;
     color: white;
-    background: radial-gradient(ellipse, rgba(243, 195, 1, 0.5), rgba(243, 195, 1, 0.267), rgba(243, 195, 1, 0));
     height:fit-content;
 }
 .banner_text {
@@ -291,10 +310,14 @@ a {
     text-align: left;
     
     color: rgb(255, 255, 255);
-    background: radial-gradient(ellipse, rgba(243, 195, 1, 0.5), rgba(243, 195, 1, 0.267), rgba(243, 195, 1, 0));    height:fit-content;
+    text-shadow: rgb(0, 0, 0) 0px 0px 15px;
+    height:fit-content;
 }
 
 /* Home page specific styles */
+#home .logo_text, #home .menu_text {
+    color: rgb(255, 255, 255);
+}
 #home .menu_button_line {
     background-color: rgb(255, 255, 255);
 }
@@ -302,10 +325,10 @@ a {
     width: 100vw;
     height: 100vh;
 
-    background-image: url("trainsunsetgif.gif");
+    background-image: url("RHSViewFromTrain.png");
     background-repeat: no-repeat;
     background-size: cover;
-    background-position: center;
+    background-position: bottom center;
 
     background-color: black;
 
@@ -326,6 +349,8 @@ a {
     box-sizing: border-box;
 
     padding: 0 8% 0 8%;
+
+    background-color: #1E1009;
 }
 .home_about_desc {
     display: flex;
@@ -341,25 +366,26 @@ a {
 .home_about_desc h3 {
     width: 60%;
     height: 50%;
+    color: #93806E;
 }
 .home_about_img {
     width: 20rem;
     aspect-ratio: 3 / 4;
 }
-.home_about_img:nth-child(1) {
-    background-image: url(TeddyRoosevelt.png);
+#home_about > div:nth-child(1) > .home_about_img {
+    background-image: url(reliability.png);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
 }
-.home_about_img:nth-child(2) {
-    background-image: url(TeddyRoosevelt.png);
+#home_about > div:nth-child(2) > .home_about_img {
+    background-image: url(ramshackled.jpg);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
 }
-.home_about_img:nth-child(3) {
-    background-image: url(TeddyRoosevelt.png);
+#home_about > div:nth-child(3) > .home_about_img {
+    background-image: url(overcoming-obstacles.jpg);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -377,10 +403,12 @@ a {
     box-sizing: border-box;
 
     padding: 2.5rem 5% 2.5rem 5%;
+    background-color: #5D4224;
 }
 #home_services > h2 { 
     line-height: 3rem;
     margin-bottom: 0.8rem;
+    color: #EDB45A;
 }
 #home_services_section_1 {
     display: grid;
@@ -398,7 +426,7 @@ a {
 
     padding: 0.5rem 1rem 0.5rem 1rem;
 
-    background-color: aquamarine;
+    background-color: #93806E;
 }
 .home_service_option > h3 {
     line-height: 2rem;
@@ -424,10 +452,18 @@ a {
 
     margin: 2rem auto 0 auto;
 
-    background-image: url(TeddyRoosevelt.png);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
+}
+#home_service_img_A {
+    background-image: url(longboard.jpeg);
+}
+#home_service_img_B {
+    background-image: url(underground-rail.jpg);
+}
+#home_service_img_C {
+    background-image: url(vespa-sidecar.jpg);
 }
 .home_service_button {
     width: 100%;
@@ -444,7 +480,7 @@ a {
 
     border-radius: 0.5rem;
 
-    background-color: rgb(217, 0, 255);
+    background-color: #007CBE;
 }
 .home_service_button a {
     display: flex;
@@ -454,19 +490,31 @@ a {
     width: 100%;
     height: 100%;
 }
+.home_service_button:hover {
+    background-color: #0168a0;
+}
+.home_service_button h5 {
+    color: #1E1009;
+} 
+#home_services_section_2 {
+    padding: 5% 5% 200px 5%;
+    box-sizing: border-box;
+    background-color: #5D4224;
+} 
 .home_service_option_special {
     display: grid;
     grid-template-rows: repeat(4, auto);
     grid-template-columns: repeat(3, minmax(0, 1fr));;
     gap: 3rem;
-    padding: 0 5% 0 5%;
-    box-sizing: border-box;
+    border-radius: 25px;
+    padding: 0.5rem 1rem 0.5rem 1rem;
+    background-color: #93806E;
 }
 #home_service_img_D {
     width: 40%;
     aspect-ratio: 4 / 3;
 
-    background-image: url(TeddyRoosevelt.png);
+    background-image: url(rickshaw.jpg);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -503,7 +551,10 @@ a {
 
 /* About page */
 #about_page .menu_text {
-    color: black;
+    color: #1E1009;
+}
+#about_page .notHome_page_img {
+    background-image: url("goldentrain1.png");
 }
 #about_content_section {
     display: flex;
@@ -515,8 +566,8 @@ a {
     height: fit-content;
     box-sizing: border-box;
 
-    padding: 2% 8% 0 8%;
-    margin-bottom: 50px;
+    padding: 5% 8% 5% 8%;
+    background-color: #1E1009;
 }
 #about_content_section > div{
     display: flex;
@@ -532,10 +583,13 @@ a {
     width: 60%;
     margin-right: auto;
 }
+#about_content_content > * {
+    color: #93806E;
+}
 #about_content_img {
     width: 250px;
     aspect-ratio: 4.6 / 7;
-    background-image: url("placeholder.jpg");
+    background-image: url("goldenhour train.jpeg");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -551,8 +605,8 @@ a {
     height: fit-content;
     box-sizing: border-box;
 
-    padding: 2% 8% 0 8%;
-    margin-bottom: 400px;
+    padding: 2% 8% 400px 8%;
+    background-color: #93806E;
 }
 #about_people > div{
     display: flex;
@@ -583,6 +637,8 @@ a {
     height: 10vw;
     text-align: center;
 
+    transition: transform 0.2s ease-out;
+
     left: 100vw;
     margin-top: 15%;
     position: absolute;
@@ -593,6 +649,7 @@ a {
 }
 .floating_person .floating_text {
     display: none;
+    color: #1E1009;
 }
 .floating_person:nth-child(1) {
     animation-delay: 0s;
@@ -614,37 +671,41 @@ a {
     height: 10vw;
 
     border-radius: 1000px;
-    background-color: rgb(127, 155, 255);
 }
 #jaydenhe_img {
-    background-image: url(el_gato_gordo.png);
+    background-image: url(jayden.png);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
+    background-color: #EDB45A;
 }
 #kellennakano_img {
-    background-image: url(TeddyRoosevelt.png);
+    background-image: url(kellen.png);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
+    background-color: #007CBE;
 }
 #abrahamlincoln_img {
-    background-image: url(el_gato_gordo.png);
+    background-image: url(abe.png);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
+    background-color: #EDB45A;
 }
 #minghamwen_img {
-    background-image: url(TeddyRoosevelt.png);
+    background-image: url(minghan.png);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
+    background-color: #007CBE;
 }
 #happy_img {
-    background-image: url(el_gato_gordo.png);
+    background-image: url(happy.png);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
+    background-color: #EDB45A;
 }
 .floating_person:hover, .floating_person:active {
     padding-top: 1%;
@@ -652,6 +713,7 @@ a {
     transform: scale(150%, 150%);
     border-radius: 25px;
     width:fit-content;
+    transition: transform 0.2s ease-in;
 }
 .floating_person:hover .floating_text, .floating_person:active .floating_text {
     display: flex;
@@ -668,6 +730,9 @@ a {
 }
 
 /* Services page specific stuff */
+#services_page .notHome_page_img {
+    background-image: url("goldentrain2.png");
+}
 #services_content_section {
     display: flex;
     flex-direction: column;
@@ -679,6 +744,10 @@ a {
     box-sizing: border-box;
 
     padding: 2% 8% 8% 8%;
+    background-color: #1E1009;
+}
+#services_content_section *:not(h1){
+    color:#93806E;
 }
 #services_content_section > div{
     display: flex;
@@ -710,21 +779,34 @@ a {
 
     margin: 0;
     padding: 1.5rem 2rem 1.5rem 2rem;
+    background-color: #5D4224;
 }
 #services_nav_bar > a {
     margin-left: 2rem;
     margin-right: 2rem;
 }
+#services_nav_bar > a * {
+    color: #EDB45A;
+}
 
 #rent_vehicle, #public_transit, #private_transit, #special_transit {
     width: 100vw;
-    height: 100vh;
+    height: fit-content;
     box-sizing: border-box;
-    padding: 2% 8% 5% 8%;
-    margin-bottom: 10%;
+    padding: 2% 8% 10% 8%;
+}
+#rent_vehicle, #private_transit {
+    background-color: #1E1009;
+}
+#rent_vehicle .services_option .services_option_text *, #private_transit .services_option .services_option_text * {
+    color: #93806E;
+}
+#public_transit, #special_transit {
+    background-color: #93806E;
 }
 #rent_vehicle > h2, #public_transit > h2, #private_transit > h2, #special_transit > h2 {
     margin: 0 0 2rem 0;
+    color: #EDB45A;
 }
 #rent_vehicle > div, #public_transit > div, #private_transit > div, #special_transit > div {
     display: grid;
@@ -754,73 +836,73 @@ a {
     margin: 0;
 }
 #serviceimgA {
-    background-image: url("TeddyRoosevelt.png");
+    background-image: url("longboard.jpeg");
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
 }
 #serviceimgB {
-    background-image: url("TeddyRoosevelt.png");
+    background-image: url("hoverboard.jpg");
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
 }
 #serviceimgC {
-    background-image: url("TeddyRoosevelt.png");
+    background-image: url("flying-machine.jpeg");
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
 }
 #serviceimgD {
-    background-image: url("TeddyRoosevelt.png");
+    background-image: url("railroad.jpg");
     background-repeat: no-repeat;
-    background-position: center;
+    background-position: left;
     background-size: cover;
 }
 #serviceimgE {
-    background-image: url("TeddyRoosevelt.png");
+    background-image: url("underground-rail.jpg");
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
 }
 #serviceimgF {
-    background-image: url("TeddyRoosevelt.png");
+    background-image: url("trolley.jpg");
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
 }
 #serviceimgG {
-    background-image: url("TeddyRoosevelt.png");
+    background-image: url("transport-pod.jpg");
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
 }
 #serviceimgH {
-    background-image: url("TeddyRoosevelt.png");
+    background-image: url("plane.jpeg");
     background-repeat: no-repeat;
-    background-position: center;
+    background-position: 70%;
     background-size: cover;
 }
 #serviceimgI {
-    background-image: url("TeddyRoosevelt.png");
+    background-image: url("vespa-sidecar.jpg");
     background-repeat: no-repeat;
-    background-position: center;
+    background-position: 35%;
     background-size: cover;
 }
 #serviceimgJ {
-    background-image: url("TeddyRoosevelt.png");
+    background-image: url("rickshaw.jpg");
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
 }
 #serviceimgK {
-    background-image: url("TeddyRoosevelt.png");
+    background-image: url("johnny.jpeg");
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
 }
 #serviceimgL {
-    background-image: url("TeddyRoosevelt.png");
+    background-image: url("piggyback.jpeg");
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
@@ -828,6 +910,9 @@ a {
 
 
 /* Contact page specific styling */
+#contact_page .notHome_page_img {
+    background-image: url("tungtungtrain.png");
+}
 .contact_content_section {
     display: flex;
     flex-direction: row;
@@ -837,7 +922,8 @@ a {
     height: fit-content;
     box-sizing: border-box;
 
-    padding: 2% 8% 0% 8%;
+    padding: 3% 8% 5% 8%;
+    background-color: #93806E;
 }
 .contact_content_section > div {
     display: flex;
@@ -854,21 +940,25 @@ a {
 }
 .grid_column_1 {
     grid-column: 1;
-    
+    color: #5D4224;
 }
 .grid_column_3 {
     grid-column: 3;
     white-space: nowrap;
     overflow: visible;
     margin: 1rem;
+    color: #1E1009;
 }
 
 
 /* Navigation page specific styling */
+#navigation_page {
+    background-color: #93806E;
+}
 .miniheader {
     text-decoration: none;
     margin-bottom: 1rem;
-    color: rgb(117, 117, 117);
+    color: #5D4224;
 }
 #big_options {
     display: flex;
@@ -879,22 +969,21 @@ a {
     width: fit-content;
     height: fit-content;
 
-    color: rgb(0, 0, 0)
+    color: #EDB45A;
 }
 .big_option {
-    font-size: 4rem;
     padding: 0.5rem 0 0.5rem 0;
     margin: 0;
     width: fit-content;
 }
 .big_option a {
-    color: rgb(0, 0, 0);
+    color: #EDB45A;
 }
 #big_options:has(.big_option:hover) .big_option:not(:hover) a, #big_options:has(.big_option:active) .big_option:not(:active) a{
-    color: rgba(0, 0, 0, 0.394);
+    color: #edb55a4a;
 }
 #big_options .big_option:hover a, #big_options .big_option:active a {
-    color: rgb(0, 0, 0);    
+    color: #EDB45A;    
 }
 #navigation_content {
     display: flex;
@@ -933,12 +1022,15 @@ footer {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     grid-template-rows: repeat (2, auto);
-    margin-top: 200px;
-    padding: 0 5% 0 5%;
+    padding: 3% 5% 0 5%;
+    background-color: #1E1009;
 }
 .footer_logo {
     grid-column: 1 / span 1;
     grid-row: 1 / span 1;
+}
+footer .footer_logo .logo_text {
+    color: #EDB45A;
 }
 .logo_img {
     height: 3rem;
@@ -955,6 +1047,7 @@ footer {
 }
 .footer_anchor {
     margin: 0;
+    color: #EDB45A
 }
 .footer_contacts {
     grid-column: 3 / span 1;
@@ -964,11 +1057,16 @@ footer {
 .footer_contacts .other_info_div {
     margin-top: 0;
 }
+.footer_contacts .other_info_div > * {
+    color: #EDB45A;
+}
 .footer_contacts .other_info_div .miniheader {
     margin-top: 0;
+    color: #ffffff;
 }
 .footer_copyright {
     grid-column: 1 / span 3;
     grid-row: 2 / span 1;
     text-align: left;
+    color: rgb(255, 255, 255);
 }
